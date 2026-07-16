@@ -1,0 +1,33 @@
+# Sample Protein Sequences for Testing the Protein Sequence Analyzer
+#
+# Lines beginning with '#' are comments and should be ignored.
+# Copy any sequence below (without the label) and paste it into the
+# program when prompted for "Enter protein sequence:".
+
+# --- Valid sequences ---
+
+# Human Insulin - Chain A (21 residues)
+GIVEQCCTSICSLYQLENYCN
+
+# Human Insulin - Chain B (30 residues)
+FVNQHLCGSHLVEALYLVCGERGFFYTPKT
+
+# Short synthetic test peptide (10 residues)
+MKTAYIAKQR
+
+# Glycine-rich test peptide (10 residues)
+GGGGGAAAAA
+
+# Mixed composition test peptide (20 residues)
+MKTAYIAKQRWFYCDEHPST
+
+# --- Invalid sequences (for testing error handling) ---
+
+# Contains invalid letters B, J, O, U, X, Z (not standard amino acids)
+MKTBJOUXZR
+
+# Contains numbers and symbols
+MK7TA@Y!AK#QR
+
+# Contains a space in the middle of the sequence
+MKT AYI AKQR

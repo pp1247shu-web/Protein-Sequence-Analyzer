@@ -1,0 +1,14 @@
+# Protein Sequence Analyzer - Dependencies
+#
+# This project intentionally uses ONLY the Python Standard Library.
+# No third-party packages are required to run the application or the
+# test suite.
+#
+# Requirement: Python 3.10 or newer.
+#
+# If you are using a virtual environment, you can still create one for
+# isolation purposes, but there is nothing to install:
+#
+#   python3 -m venv venv
+#   source venv/bin/activate   (Windows: venv\Scripts\activate)
+#   python3 main.py
