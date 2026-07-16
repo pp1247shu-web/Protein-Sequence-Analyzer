@@ -235,11 +235,13 @@ Building this project reinforces:
 
 ## 👤 Author
 
-**Protein Sequence Analyzer** — created as a portfolio-ready
-Bioinformatics + Python project.
+**Shubham Pandey**
 
-Feel free to fork, extend, and use this project as a learning resource
-or as a foundation for more advanced bioinformatics tools.
+B.Sc. Biotechnology Student | Aspiring Bioinformatician
+
+Passionate about Bioinformatics, Computational Biology, AI, and Genomics.
+
+GitHub: https://github.com/pp1247shu-web
 
 ## 📄 License
 
